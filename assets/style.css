@@ -137,6 +137,21 @@ p { margin: 0 0 1.1em; }
   .contact-layout { grid-template-columns: 1fr; gap: 36px; }
   .presentation-list li { grid-template-columns: 1fr; gap: 8px; }
   .page-body { padding-bottom: 40px; }
+  .site-footer {
+  background-color: #152b38; /* Band color */
+  color: #ffffff;            /* Text color */
+  border-top: none;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
